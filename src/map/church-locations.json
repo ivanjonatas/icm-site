@@ -262,16 +262,5 @@
     "geocodedStreet": "Rua José Pedro Da Silva",
     "osmRef": "N/11283745281",
     "geocodedAt": "2026-10-18"
-  },
-  {
-    "churchId": "viseu",
-    "municipalityId": "1823",
-    "locality": "Viseu",
-    "point": [483.65, 610.06],
-    "precision": "venue",
-    "coordinates": [-7.907500000000001, 40.63138888888889],
-    "geocodedStreet": "Rua Príncipe Perfeito · Montebelo Príncipe Perfeito Viseu Garden Hotel",
-    "coordinateSource": "https://montebelohotels.com/montebelo-principe-perfeito-viseu/en/contacts",
-    "geocodedAt": "2026-10-19"
   }
 ]

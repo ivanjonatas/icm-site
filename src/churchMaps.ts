@@ -126,10 +126,6 @@ const destinations: Record<string, Destination> = {
     lng: -8.8855516,
     placeId: 'ChIJIxkbZxdDGQ0RjNCLRttmdms',
   },
-  viseu: {
-    lat: 40.63138888888889,
-    lng: -7.9075,
-  },
 };
 
 export function churchMapsUrl(

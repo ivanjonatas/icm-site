@@ -6,7 +6,6 @@ type Network = 'instagram' | 'youtube';
 
 const profiles: Record<Network, {name: string; handle: string; url: string}[]> = {
   instagram: [
-    {name: 'ESF Portugal', handle: '@esf_portugal', url: 'https://www.instagram.com/esf_portugal/#'},
     {name: 'ICM Portugal', handle: '@igrejacristamaranata_portugal', url: 'https://www.instagram.com/igrejacristamaranata_portugal/#'},
     {name: 'ICM Oficial', handle: '@igrejacristamaranata_oficial', url: 'https://www.instagram.com/igrejacristamaranata_oficial/#'},
   ],
@@ -283,7 +282,6 @@ export function Footer() {
           <h2>Canais institucionais</h2>
           <External href="https://www.igrejacristamaranata.org.br/">Igreja Cristã Maranata</External>
           <External href="https://esf.pt/">Evangelho Sem Fronteiras em Portugal</External>
-          <External href="https://www.instagram.com/esf_portugal/">ESF Portugal no Instagram</External>
         </div>
         <div className="footer-visit">
           <Icon name="pin" />
