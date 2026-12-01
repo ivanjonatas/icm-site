@@ -3,264 +3,408 @@
     "churchId": "alenquer",
     "municipalityId": "1101",
     "locality": "Alenquer",
-    "point": [154.28, 1228.57],
-    "precision": "street",
-    "coordinates": [-9.0036212, 39.0510808],
+    "point": [
+      153.13,
+      1226.89
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.0074481,
+      39.0554301
+    ],
     "geocodedStreet": "Avenida 25 de Abril",
-    "osmRef": "W/1160070260",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Av.%2025%20de%20Abril%20106%2C%202580-372%20Alenquer%2C%20Portugal"
   },
   {
     "churchId": "amadora",
     "municipalityId": "1115",
     "locality": "Amadora",
-    "point": [90.25, 1347.58],
-    "precision": "street",
-    "coordinates": [-9.2166975, 38.7428473],
-    "geocodedStreet": "Rua Maria Lamas",
-    "osmRef": "W/216270755",
-    "geocodedAt": "2026-10-18"
+    "point": [
+      91.72,
+      1345.82
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.2118114,
+      38.7474104
+    ],
+    "geocodedStreet": "Rua Duarte Pacheco Pereira",
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Duarte%20Pacheco%20Pereira%2C%202E%2C%202720-212%20Amadora%2C%20Portugal"
   },
   {
     "churchId": "braga",
     "municipalityId": "0303",
     "locality": "Braga",
-    "point": [325.07, 248.12],
-    "precision": "street",
-    "coordinates": [-8.435236, 41.5392321],
+    "point": [
+      325.43,
+      247.98
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.4340453,
+      41.5395809
+    ],
     "geocodedStreet": "Rua da Quinta de Santa Maria",
-    "osmRef": "W/108144689",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20da%20Quinta%20de%20Santa%20Maria%20N%C2%B0%20117%2C%204700-244%20Braga%2C%20Portugal"
   },
   {
     "churchId": "caldas-da-rainha",
     "municipalityId": "1006",
     "locality": "Caldas da Rainha",
-    "point": [112.82, 1091.17],
-    "precision": "street",
-    "coordinates": [-9.1415868, 39.4052787],
+    "point": [
+      112.82,
+      1091.05
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.1415896,
+      39.4055785
+    ],
     "geocodedStreet": "Rua Manuel Mafra",
-    "osmRef": "W/658392039",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Manuel%20Mafra%2022A%2C%202500-852%20Caldas%20da%20Rainha%2C%20Portugal"
   },
   {
     "churchId": "carregado",
     "municipalityId": "1101",
     "locality": "Carregado",
-    "point": [163.77, 1239.88],
-    "precision": "street",
-    "coordinates": [-8.9720225, 39.021843],
+    "point": [
+      163.59,
+      1239.87
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.9726353,
+      39.0218771
+    ],
     "geocodedStreet": "Praceta João Golçalves Zarco",
-    "osmRef": "W/146477089",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Praceta%20Jo%C3%A3o%20Gon%C3%A7alves%20Zarco%2050%2C%20Carregado%2C%20Portugal"
   },
   {
     "churchId": "cartaxo",
     "municipalityId": "1406",
     "locality": "Cartaxo",
-    "point": [219.57, 1185.64],
-    "precision": "locality",
-    "coordinates": [-8.7863222, 39.1619462],
+    "point": [
+      218.58,
+      1186.65
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.7896214,
+      39.1593244
+    ],
     "geocodedStreet": "Cartaxo",
-    "osmRef": "R/5400567",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Cartaxo%20Rua%20Dr.%20Manuel%20Gomes%20da%20Silva%208A%2C%20Portugal"
   },
   {
     "churchId": "coimbra",
     "municipalityId": "0603",
     "locality": "Coimbra",
-    "point": [325.22, 779.58],
+    "point": [
+      325.2,
+      779.55
+    ],
     "precision": "address",
-    "coordinates": [-8.4347524, 40.2018774],
+    "coordinates": [
+      -8.4347986,
+      40.2019519
+    ],
     "geocodedStreet": "Rua da Feitoria dos Linhos",
-    "osmRef": "N/11961989784",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Feitoria%20dos%20Linhos%2017%2C%203040-252%20Coimbra%2C%20Portugal"
   },
   {
     "churchId": "cruz-pau-amora",
     "municipalityId": "1510",
     "locality": "Amora",
-    "point": [119.23, 1394.79],
+    "point": [
+      119.24,
+      1394.79
+    ],
     "precision": "address",
-    "coordinates": [-9.1202563, 38.6201883],
+    "coordinates": [
+      -9.1202334,
+      38.6202011
+    ],
     "geocodedStreet": "Rua do Minho",
-    "osmRef": "W/491811075",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Rua%20do%20Minho%204%20Amora%2C%20Portugal"
   },
   {
     "churchId": "entroncamento",
     "municipalityId": "1410",
     "locality": "Entroncamento",
-    "point": [313.29, 1069.9],
-    "precision": "street",
-    "coordinates": [-8.4744572, 39.4599594],
+    "point": [
+      312.82,
+      1071.1
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.4760012,
+      39.4568764
+    ],
     "geocodedStreet": "Rua Dom Afonso Henriques",
-    "osmRef": "W/1487647067",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Dom%20Afonso%20Henriques%2097%2C%202330-137%20Entroncamento%2C%20Portugal"
   },
   {
     "churchId": "estarreja",
     "municipalityId": "0108",
     "locality": "Estarreja",
-    "point": [283.77, 561.25],
-    "precision": "street",
-    "coordinates": [-8.5726866, 40.7545388],
+    "point": [
+      283.7,
+      561.36
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.5729253,
+      40.7542589
+    ],
     "geocodedStreet": "Rua Dom Manuel I",
-    "osmRef": "W/134486108",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Estarreja%20Rua%20Dom%20Manuel%20I%2085%2C%20Portugal"
   },
   {
     "churchId": "evora",
     "municipalityId": "0705",
     "locality": "Évora",
-    "point": [480.72, 1418.94],
-    "precision": "street",
-    "coordinates": [-7.9172718, 38.5573827],
+    "point": [
+      480.42,
+      1418.91
+    ],
+    "precision": "address",
+    "coordinates": [
+      -7.9182433,
+      38.5574535
+    ],
     "geocodedStreet": "Rua Hermes da Fonseca Vermelho",
-    "osmRef": "W/147056454",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Rua%20Hermes%20da%20Fonseca%20Vermelho%2035%2C%207005-206%20%C3%89vora%2C%20Portugal"
   },
   {
     "churchId": "famalicao",
     "municipalityId": "0312",
     "locality": "Ribeirão",
-    "point": [289.82, 319.99],
+    "point": [
+      289.76,
+      319.99
+    ],
     "precision": "address",
-    "coordinates": [-8.552536, 41.359941],
+    "coordinates": [
+      -8.552751,
+      41.3599518
+    ],
     "geocodedStreet": "Rua Almeida Garrett",
-    "osmRef": "N/10293789258",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Ribeir%C3%A3o%20Rua%20Almeida%20Garrett%202%2C%20Portugal"
   },
   {
     "churchId": "faro",
     "municipalityId": "0805",
     "locality": "Faro",
-    "point": [476.4, 1999.25],
-    "precision": "street",
-    "coordinates": [-7.9316367, 37.0314135],
+    "point": [
+      476.24,
+      2000.96
+    ],
+    "precision": "address",
+    "coordinates": [
+      -7.9321657,
+      37.0268759
+    ],
     "geocodedStreet": "Rua do Alportel",
-    "osmRef": "W/897733421",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Rua%20do%20Alportel%20243%20loja%20C%2C%20Faro%2C%20Portugal"
   },
   {
     "churchId": "leiria",
     "municipalityId": "1009",
     "locality": "Leiria",
-    "point": [214.24, 960.6],
+    "point": [
+      214.2,
+      960.6
+    ],
     "precision": "address",
-    "coordinates": [-8.8040644, 39.740213],
+    "coordinates": [
+      -8.8042059,
+      39.7402209
+    ],
     "geocodedStreet": "Avenida Marquês de Pombal",
-    "geocodedAt": "2026-10-31",
-    "coordinateSource": "https://maps.app.goo.gl/3rn5CvnJJpA5tfFt5"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Avenida%20Marqu%C3%AAs%20de%20Pombal%2012B%2C%202410-152%20Leiria%2C%20Portugal"
   },
   {
     "churchId": "lisboa",
     "municipalityId": "1106",
     "locality": "Lisboa",
-    "point": [111.46, 1346.87],
-    "precision": "street",
-    "coordinates": [-9.1461099, 38.7446742],
+    "point": [
+      111.55,
+      1347.11
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.1457961,
+      38.7440635
+    ],
     "geocodedStreet": "Rua Chaby Pinheiro",
-    "osmRef": "W/178231860",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Rua%20Chaby%20Pinheiro%208A%2C%201000-096%20Lisboa%2C%20Portugal"
   },
   {
     "churchId": "maanaim-de-portugal",
     "municipalityId": "1114",
     "locality": "Póvoa de Santa Iria",
-    "point": [131.33, 1302.13],
-    "precision": "street",
-    "coordinates": [-9.0799915, 38.8607018],
+    "point": [
+      131.09,
+      1302.43
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.0807848,
+      38.8599312
+    ],
     "geocodedStreet": "Avenida do Casal da Serra",
-    "osmRef": "W/1337997959",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Avenida%20Casal%20da%20Serra%201%2C%202625-002%20P%C3%B3voa%20de%20Santa%20Iria%2C%20Portugal"
   },
   {
     "churchId": "mafra",
     "municipalityId": "1109",
     "locality": "Mafra",
-    "point": [55.2, 1271.7],
-    "precision": "street",
-    "coordinates": [-9.3333394, 38.9395174],
+    "point": [
+      55.13,
+      1271.34
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.3335755,
+      38.940468
+    ],
     "geocodedStreet": "Rua Ferreira de Castro",
-    "osmRef": "W/27258114",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Rua%20Ferreira%20de%20Castro%2027%2C%202640-482%20Mafra%2C%20Portugal"
   },
   {
     "churchId": "maia",
     "municipalityId": "1306",
     "locality": "Águas Santas",
-    "point": [287.59, 383.15],
-    "precision": "street",
-    "coordinates": [-8.5599747, 41.2020051],
+    "point": [
+      287.91,
+      382.73
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.5589226,
+      41.2030604
+    ],
     "geocodedStreet": "Rua Abel Salazar",
-    "osmRef": "W/933037216",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Abel%20Salazar%20370%2C%204425-005%20%C3%81guas%20Santas%2C%20Portugal"
   },
   {
     "churchId": "montijo",
     "municipalityId": "1507",
     "locality": "Montijo",
-    "point": [166.14, 1362.87],
-    "precision": "street",
-    "coordinates": [-8.9641531, 38.7031562],
+    "point": [
+      164.42,
+      1362.54
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.9698735,
+      38.7039896
+    ],
     "geocodedStreet": "Rua José Joaquim Marques",
-    "osmRef": "W/436857819",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20Jos%C3%A9%20Joaquim%20Marques%20111%2C%202870-348%20Montijo%2C%20Portugal"
   },
   {
     "churchId": "odivelas",
     "municipalityId": "1116",
     "locality": "Odivelas",
-    "point": [102.6, 1327.43],
-    "precision": "street",
-    "coordinates": [-9.1755983, 38.7951252],
+    "point": [
+      102.76,
+      1327.24
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.1750693,
+      38.7956246
+    ],
     "geocodedStreet": "Largo Elina Guimarães",
-    "osmRef": "W/825397667",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Largo%20Elina%20Guimar%C3%A3es%205D%2C%202675-308%20Odivelas%2C%20Portugal"
   },
   {
     "churchId": "portimao",
     "municipalityId": "0811",
     "locality": "Portimão",
-    "point": [292.79, 1958.62],
-    "precision": "street",
-    "coordinates": [-8.5426612, 37.1392722],
+    "point": [
+      293.46,
+      1958.58
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.5404439,
+      37.1393904
+    ],
     "geocodedStreet": "Avenida São João de Deus",
-    "osmRef": "W/1188480591",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Portim%C3%A3o%2C%20Portugal"
   },
   {
     "churchId": "porto",
     "municipalityId": "1312",
     "locality": "Porto",
-    "point": [279.39, 396.32],
-    "precision": "street",
-    "coordinates": [-8.5872649, 41.1690259],
+    "point": [
+      280.09,
+      396.59
+    ],
+    "precision": "address",
+    "coordinates": [
+      -8.5849158,
+      41.1683402
+    ],
     "geocodedStreet": "Rua de Contumil",
-    "osmRef": "W/549454262",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Porto%20Rua%20de%20Contumil%20813%2C%20Portugal"
   },
   {
     "churchId": "queluz",
     "municipalityId": "1111",
     "locality": "Queluz",
-    "point": [78.22, 1343.03],
-    "precision": "street",
-    "coordinates": [-9.2567255, 38.7546467],
+    "point": [
+      78.42,
+      1343.12
+    ],
+    "precision": "address",
+    "coordinates": [
+      -9.2560708,
+      38.7544264
+    ],
     "geocodedStreet": "Rua Óscar Monteiro Torres",
-    "osmRef": "W/37264210",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=R.%20%C3%93scar%20Monteiro%20Torres%202%2C%202745-011%20Queluz%2C%20Portugal"
   },
   {
     "churchId": "setubal",
     "municipalityId": "1512",
     "locality": "Setúbal",
-    "point": [189.75, 1430.86],
+    "point": [
+      189.76,
+      1430.85
+    ],
     "precision": "address",
-    "coordinates": [-8.885561, 38.526361],
+    "coordinates": [
+      -8.8855516,
+      38.5263878
+    ],
     "geocodedStreet": "Rua José Pedro Da Silva",
-    "osmRef": "N/11283745281",
-    "geocodedAt": "2026-10-18"
+    "geocodedAt": "2026-12-01",
+    "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Igreja%20Crist%C3%A3%20Maranata%20Set%C3%BAbal%20Rua%20Jos%C3%A9%20Pedro%20da%20Silva%2011%2C%20Portugal"
   }
 ]

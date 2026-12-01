@@ -1,4 +1,4 @@
-import React, {useId} from 'react';
+import React from 'react';
 import type {Church} from '../types';
 import {churchMapsUrl} from '../churchMaps';
 import photosData from '../church-photos.json';
@@ -24,15 +24,6 @@ export function ChurchCard({
   church: Church;
 }) {
   const photo = photos[church.id];
-  const gradientId = useId();
-
-  const instagramHandle = church.instagram
-    ? '@' +
-      new URL(church.instagram)
-        .pathname
-        .split('/')
-        .filter(Boolean)[0]
-    : '';
 
   return (
     <article
@@ -125,93 +116,11 @@ export function ChurchCard({
           </details>
         ) : (
           <p className="small-note church-card__schedule-note">
-            Consulte os horários dos cultos no Instagram da igreja.
+            Confirme os horários dos cultos junto da congregação antes da visita.
           </p>
         )}
 
         <div className="church-card__actions">
-          {church.instagram && (
-            <a
-              className="church-card__instagram"
-              href={church.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={
-                'Instagram da igreja de ' +
-                church.name +
-                ': ' +
-                instagramHandle +
-                ' (abre num novo separador)'
-              }
-            >
-              <svg
-                className="church-card__instagram-icon"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke={
-                  'url(#' +
-                  gradientId +
-                  ')'
-                }
-                strokeWidth="1.8"
-                aria-hidden="true"
-              >
-                <defs>
-                  <linearGradient
-                    id={gradientId}
-                    x1="0"
-                    y1="1"
-                    x2="1"
-                    y2="0"
-                  >
-                    <stop
-                      offset="0%"
-                      stopColor="#f9a63a"
-                    />
-                    <stop
-                      offset="45%"
-                      stopColor="#e1306c"
-                    />
-                    <stop
-                      offset="100%"
-                      stopColor="#833ab4"
-                    />
-                  </linearGradient>
-                </defs>
-
-                <rect
-                  x="3"
-                  y="3"
-                  width="18"
-                  height="18"
-                  rx="5"
-                />
-
-                <circle
-                  cx="12"
-                  cy="12"
-                  r="4"
-                />
-
-                <circle
-                  cx="17.5"
-                  cy="6.5"
-                  r="1"
-                  fill={
-                    'url(#' +
-                    gradientId +
-                    ')'
-                  }
-                  stroke="none"
-                />
-              </svg>
-
-              <span>
-                {instagramHandle}
-              </span>
-            </a>
-          )}
-
           <External
             className="text-link"
             href={churchMapsUrl(

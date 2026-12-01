@@ -12,13 +12,12 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm.alenquer/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "amadora",
     "name": "Amadora",
-    "address": "R. Duarte Pacheco Pereira 2E, Damaia, 2720-212 Amadora",
+    "address": "R. Duarte Pacheco Pereira, 2E, 2720-212 Amadora",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -28,8 +27,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmamadora/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "braga",
@@ -59,13 +57,12 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmcaldasdarainha/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "carregado",
     "name": "Carregado",
-    "address": "Praceta João Gonçalves Zarco,  50 – C/V D – 2580-484",
+    "address": "Praceta João Gonçalves Zarco 50, C/V D, 2580-484 Carregado",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -77,8 +74,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmcarregado/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "cartaxo",
@@ -93,8 +89,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmcartaxo/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "coimbra",
@@ -112,8 +107,8 @@
   },
   {
     "id": "cruz-pau-amora",
-    "name": "Cruz Pau Amora",
-    "address": "Rua do Minho, 4 C - R/C – 2845-582",
+    "name": "Cruz de Pau",
+    "address": "Rua do Minho 4C, R/C, 2845-097 Amora",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -123,8 +118,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmcruzdepau/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "entroncamento",
@@ -139,13 +133,12 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm.entroncamento/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "estarreja",
     "name": "Estarreja",
-    "address": "Rua Dom Manuel I nº85, 3860-366 - Estarreja",
+    "address": "Rua Dom Manuel I 85, 3860-366 Estarreja",
     "region": "Centro",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -155,8 +148,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm_estarreja/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "evora",
@@ -176,7 +168,7 @@
   {
     "id": "famalicao",
     "name": "Famalicão",
-    "address": "Rua Almeida Garret 2, loja 2, 4760-708 Ribeirão, Famalicão",
+    "address": "Rua Almeida Garrett 2, loja 2, 4760-708 Ribeirão, Famalicão",
     "region": "Norte",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -185,8 +177,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm_famalicao/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "faro",
@@ -201,8 +192,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/igrejacristamaranata_faro/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "leiria",
@@ -217,13 +207,12 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-31",
-    "instagram": "https://www.instagram.com/icm.leiria.pt/"
+    "verifiedAt": "2026-10-31"
   },
   {
     "id": "lisboa",
     "name": "Lisboa",
-    "address": "Rua Chaby Pinheiro, 8 A – 1000-096",
+    "address": "Rua Chaby Pinheiro 8A, 1000-096 Lisboa",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -235,12 +224,12 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "maanaim-de-portugal",
     "name": "Maanaim de Portugal",
-    "address": "Avenida Casal da Serra, 1 CP 2625-002, Póvoa de Sta Iria e Forte da Casa",
+    "address": "Avenida Casal da Serra 1, 2625-022 Póvoa de Santa Iria",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -250,8 +239,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmmaanaimportugal/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "mafra",
@@ -266,8 +254,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmmafra/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "maia",
@@ -282,8 +269,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm.maia/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "montijo",
@@ -303,7 +289,7 @@
   {
     "id": "odivelas",
     "name": "Odivelas",
-    "address": "Largo Elina Guimarães,  5 D – 2675-308",
+    "address": "Largo Elina Guimarães 5D, 2675-345 Odivelas",
     "region": "Lisboa e Vale do Tejo",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -315,13 +301,12 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm_odivelas/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "portimao",
     "name": "Portimão",
-    "address": "Rua São João de Deus nº 52 - R/C - 8500-508",
+    "address": "Avenida São João de Deus 52, R/C, 8500-651 Portimão",
     "region": "Algarve",
     "schedule": [
       { "day": "Domingo · EBD", "time": "10h30" },
@@ -331,8 +316,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmportimao/"
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "porto",
@@ -349,8 +333,7 @@
       { "day": "Sábado", "time": "19h00" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-31",
-    "instagram": "https://www.instagram.com/igrejacristamaranata_porto/"
+    "verifiedAt": "2026-10-31"
   },
   {
     "id": "queluz",
@@ -367,8 +350,7 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icmqueluz.pt/"
+    "verifiedAt": "2026-10-18"
   },
   {
     "id": "setubal",
@@ -383,7 +365,6 @@
       { "day": "Sábado", "time": "19h" }
     ],
     "source": "https://www.igrejacristamaranata.org.br/enderecos-no-exterior/#local_exterior-portugal",
-    "verifiedAt": "2026-10-18",
-    "instagram": "https://www.instagram.com/icm_setubal.oficial/"
+    "verifiedAt": "2026-10-18"
   }
 ]

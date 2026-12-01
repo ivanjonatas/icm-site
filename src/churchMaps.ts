@@ -1,179 +1,135 @@
 import type {Church} from './types';
 
-type Destination = {
-  lat: number;
-  lng: number;
-  placeId?: string;
+type VerifiedDestination = {
+  address: string;
+  placeId: string;
 };
 
-const destinations: Record<string, Destination> = {
-  alenquer: {
-    lat: 39.0554551,
-    lng: -9.0074812,
-    placeId: 'ChIJv4jeSQDbGA0RLFy5RpPCt-Q',
+// Destinos conferidos por rua e numero em 01/12/2026.
+const destinations: Record<string, VerifiedDestination> = {
+  "alenquer": {
+    address: "Av. 25 de Abril 106, 2580-372 Alenquer",
+    placeId: "ChIJQ2SW_wHaGA0RyThbIA5N7vs",
   },
-  amadora: {
-    lat: 38.7420563,
-    lng: -9.2172249,
-    placeId: 'ChIJA7yRpZLNHg0R4UUkUWUw9DM',
+  "amadora": {
+    address: "R. Duarte Pacheco Pereira, 2E, 2720-212 Amadora",
+    placeId: "ChIJPasL2d_MHg0R4pEQHkD6iBc",
   },
-  braga: {
-    lat: 41.5395737,
-    lng: -8.4339776,
-    placeId: 'ChIJIwW60ab9JA0RoqDZ-OxvAVw',
+  "braga": {
+    address: "R. da Quinta de Santa Maria N° 117, 4700-244 Braga",
+    placeId: "ChIJfwLwuND-JA0RqFmXntapiv4",
   },
-  'caldas-da-rainha': {
-    lat: 39.4056137,
-    lng: -9.1416504,
-    placeId: 'ChIJe8zeaDizGA0Rwn3RbDhabyU',
+  "caldas-da-rainha": {
+    address: "R. Manuel Mafra 22A, 2500-852 Caldas da Rainha",
+    placeId: "ChIJH6MtnqizGA0RcZxB3irV_VE",
   },
-  carregado: {
-    lat: 39.0218373,
-    lng: -8.9726273,
-    placeId: 'ChIJL8kK4FDZGA0RWtbJ2HCq7eQ',
+  "carregado": {
+    address: "Praceta João Gonçalves Zarco 50, C/V D, 2580-484 Carregado",
+    placeId: "ChIJO-7qYanZGA0R0Oxa2qcpmIU",
   },
-  cartaxo: {
-    lat: 39.1593244,
-    lng: -8.7896214,
-    placeId: 'ChIJK7zLVBXpGA0RWb9dkz5ZRgk',
+  "cartaxo": {
+    address: "Rua Dr. Manuel Gomes da Silva 8 A, 2070-096 Cartaxo",
+    placeId: "ChIJK7zLVBXpGA0RWb9dkz5ZRgk",
   },
-  coimbra: {
-    lat: 40.2019416,
-    lng: -8.4347325,
-    placeId: 'ChIJRce9ahT5Ig0RbNrzu9EoE_s',
+  "coimbra": {
+    address: "R. Feitoria dos Linhos 17, 3040-252 Coimbra",
+    placeId: "ChIJTx_7Yqn5Ig0RIOw6icUJWs8",
   },
-  'cruz-pau-amora': {
-    lat: 38.6202754,
-    lng: -9.1201971,
-    placeId: 'ChIJj0kH7LBLGQ0Ri-OyHMqxuRw',
+  "cruz-pau-amora": {
+    address: "Rua do Minho 4C, R/C, 2845-097 Amora",
+    placeId: "ChIJo2_yZhJKGQ0RHWnU8b8KuWY",
   },
-  entroncamento: {
-    lat: 39.4568846,
-    lng: -8.4760702,
-    placeId: 'ChIJUemvkmdjGA0RiByk6aUCY8A',
+  "entroncamento": {
+    address: "R. Dom Afonso Henriques 97, 2330-137 Entroncamento",
+    placeId: "ChIJ0UylYnpiGA0R52rReHma-zE",
   },
-  estarreja: {
-    lat: 40.7544823,
-    lng: -8.5728234,
-    placeId: 'ChIJ50dSb4ebIw0Rn7GcszgkMQo',
+  "estarreja": {
+    address: "Rua Dom Manuel I 85, 3860-366 Estarreja",
+    placeId: "ChIJMY4iI_idIw0RRVZtal6gyyc",
   },
-  evora: {
-    lat: 38.5574876,
-    lng: -7.9182127,
-    placeId: 'ChIJByVagAblGQ0Ruhq5FRdXAF0',
+  "evora": {
+    address: "Rua Hermes da Fonseca Vermelho 35, 7005-206 Évora",
+    placeId: "ChIJHXusLSrlGQ0RdSWEvzmVUWg",
   },
-  famalicao: {
-    lat: 41.3603303,
-    lng: -8.5525257,
-    placeId: 'ChIJRTQZPQBfJA0RtYtiS2k4SBY',
+  "famalicao": {
+    address: "Rua Almeida Garrett 2, loja 2, 4760-708 Ribeirão, Famalicão",
+    placeId: "ChIJRTQZPQBfJA0RtYtiS2k4SBY",
   },
-  faro: {
-    lat: 37.0268759,
-    lng: -7.9321657,
-    placeId: 'ChIJeVsXRwBTBQ0RJRfnqTX0spk',
+  "faro": {
+    address: "Rua do Alportel 243 loja C, Faro",
+    placeId: "ChIJi9YI_8tSBQ0RIVMETKi3xgU",
   },
-  leiria: {
-    lat: 39.740213,
-    lng: -8.8040644,
-    placeId: 'ChIJO14d729zIg0R8p7sl4h2OSw',
+  "leiria": {
+    address: "Avenida Marquês de Pombal 12B, 2410-152 Leiria",
+    placeId: "ChIJO14d729zIg0R8p7sl4h2OSw",
   },
-  lisboa: {
-    lat: 38.7440758,
-    lng: -9.1458258,
-    placeId: 'ChIJIUF2ZmYzGQ0RATdjIm6ffqI',
+  "lisboa": {
+    address: "Rua Chaby Pinheiro 8A, 1000-096 Lisboa",
+    placeId: "ChIJvwo3_gczGQ0RWfpWG0uEUBE",
   },
-  'maanaim-de-portugal': {
-    lat: 38.859693,
-    lng: -9.0807128,
-    placeId: 'ChIJxeSFOjgvGQ0RlR2JKRFsc8Q',
+  "maanaim-de-portugal": {
+    address: "Avenida Casal da Serra 1, 2625-022 Póvoa de Santa Iria",
+    placeId: "ChIJc0WK6JQuGQ0Rjbj6L0rIN3o",
   },
-  mafra: {
-    lat: 38.9404533,
-    lng: -9.3335102,
-    placeId: 'ChIJrz76PzHXHg0RQTL7tlngKzQ',
+  "mafra": {
+    address: "Rua Ferreira de Castro 27, 2640-482 Mafra",
+    placeId: "ChIJd6Y0otDXHg0Rw-tUa_zp2W4",
   },
-  maia: {
-    lat: 41.203123,
-    lng: -8.5589956,
+  "maia": {
+    address: "R. Abel Salazar 370, 4425-005 Águas Santas, Portugal",
+    placeId: "ChIJn5Q7eFhhJA0RIWAexh5GN0A",
   },
-  montijo: {
-    lat: 38.7039896,
-    lng: -8.9698735,
-    placeId: 'ChIJ_yuzOF85GQ0RU0A9gGSjYBo',
+  "montijo": {
+    address: "R. José Joaquim Marques 111, 2870-348 Montijo",
+    placeId: "ChIJcR0FaaA5GQ0R-7Zq8H0_dV8",
   },
-  odivelas: {
-    lat: 38.7956246,
-    lng: -9.1750693,
-    placeId: 'ChIJP13o5VgtGQ0ROzRXr1zj8WM',
+  "odivelas": {
+    address: "Largo Elina Guimarães 5D, 2675-345 Odivelas",
+    placeId: "ChIJP13o5VgtGQ0Rn_wILbJP4f8",
   },
-  portimao: {
-    lat: 37.1393904,
-    lng: -8.5404439,
-    placeId: 'ChIJeZRj4lUpGw0R_PGLsoFrIZ0',
+  "portimao": {
+    address: "Avenida São João de Deus 52, R/C, 8500-651 Portimão",
+    placeId: "ChIJeZRj4lUpGw0R_PGLsoFrIZ0",
   },
-  porto: {
-    lat: 41.1683402,
-    lng: -8.5849158,
-    placeId: 'ChIJtfwkxeplJA0RcXiLodoksQM',
+  "porto": {
+    address: "Rua de Contumil 813, 4350-134 Porto",
+    placeId: "ChIJtfwkxeplJA0RcXiLodoksQM",
   },
-  queluz: {
-    lat: 38.7544264,
-    lng: -9.2560708,
-    placeId: 'ChIJBZTyVbbNHg0RPPQFKPdpkqE',
+  "queluz": {
+    address: "R. Óscar Monteiro Torres 2, 2745-011 Queluz",
+    placeId: "ChIJxR5T2bfNHg0RAjrcoGRQTJM",
   },
-  setubal: {
-    lat: 38.5263878,
-    lng: -8.8855516,
-    placeId: 'ChIJIxkbZxdDGQ0RjNCLRttmdms',
+  "setubal": {
+    address: "R. José Pedro da Silva 11 R/C DTO, 2910-575 Setúbal",
+    placeId: "ChIJIxkbZxdDGQ0RjNCLRttmdms",
   },
 };
+
+function normaliseAddress(value: string): string {
+  return value.trim().replace(/\s+/g, ' ').toLocaleLowerCase('pt-PT');
+}
 
 export function churchMapsUrl(
   church: Pick<Church, 'id' | 'name' | 'address'>,
   mode: 'place' | 'directions' = 'place'
 ): string {
-  const destination = destinations[church.id];
   const address = church.address.trim().replace(/\s+/g, ' ');
-
-  const normalise = (value: string) =>
-    value
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase();
-
-  const locality = normalise(address).includes(normalise(church.name))
-    ? ''
-    : church.name;
-
-  const fallback = [
-    address,
-    locality,
-    /\bPortugal\b/i.test(address) ? '' : 'Portugal',
-  ]
-    .filter(Boolean)
-    .join(', ');
-
-  const point = destination
-    ? destination.lat + ',' + destination.lng
-    : fallback;
-
+  const destination = /\bPortugal\b/i.test(address)
+    ? address
+    : address + ', Portugal';
   const directions = mode === 'directions';
-
   const url = new URL(
-    'https://www.google.com/maps/' +
-    (directions ? 'dir/' : 'search/')
+    'https://www.google.com/maps/' + (directions ? 'dir/' : 'search/')
   );
 
   url.searchParams.set('api', '1');
-  url.searchParams.set(
-    directions ? 'destination' : 'query',
-    point
-  );
+  url.searchParams.set(directions ? 'destination' : 'query', destination);
 
-  if (destination?.placeId) {
+  const verified = destinations[church.id];
+  if (verified && normaliseAddress(verified.address) === normaliseAddress(address)) {
     url.searchParams.set(
       directions ? 'destination_place_id' : 'query_place_id',
-      destination.placeId
+      verified.placeId
     );
   }
 
